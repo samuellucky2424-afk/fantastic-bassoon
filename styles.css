@@ -133,7 +133,7 @@ body.scrolled .site-header::before {
 
 .brand {
   display: block;
-  width: 190px;
+  width: 220px;
 }
 
 .brand img {
@@ -419,7 +419,7 @@ body.menu-open {
   }
 
   .brand {
-    width: 180px;
+    width: 205px;
   }
 
   .projects-list a {
@@ -437,7 +437,7 @@ body.menu-open {
   }
 
   .brand {
-    width: 160px;
+    width: 180px;
   }
 
   .desktop-nav {
